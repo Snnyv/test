@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A premium and secure login portal designed with modern web aesthetics.">
+    <title>Premium Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+    
+    <div class="forms-wrapper">
+        <!-- Login Form -->
+        <div class="form-container active" id="loginContainer">
+            <div class="login-header">
+                <h1 class="login-title">Welcome Back</h1>
+                <p class="login-subtitle">Please sign in to your secure account</p>
+            </div>
+            
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" placeholder="Enter 'admin'" autocomplete="username" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter 'password'" autocomplete="current-password" required>
+                </div>
+                
+                <div class="error-message" id="loginErrorMessage" role="alert">Invalid credentials. Please try again.</div>
+                <div class="success-message" id="loginSuccessMessage" role="alert">Login successful! Redirecting to dashboard...</div>
+
+                <button type="submit" class="auth-button">Sign In</button>
+            </form>
+
+            <p class="toggle-text">Don't have an account? <span class="toggle-link" id="showRegister">Sign up here</span></p>
+        </div>
+
+        <!-- Register Form -->
+        <div class="form-container" id="registerContainer">
+            <div class="login-header">
+                <h1 class="login-title">Create Account</h1>
+                <p class="login-subtitle">Join us and start your journey</p>
+            </div>
+            
+            <form id="registerForm">
+                <div class="input-group">
+                    <label for="regUsername">Username</label>
+                    <input type="text" id="regUsername" name="username" placeholder="Choose a username" autocomplete="username" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="regEmail">Email</label>
+                    <input type="email" id="regEmail" name="email" placeholder="Enter your email" autocomplete="email" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="regPassword">Password</label>
+                    <input type="password" id="regPassword" name="password" placeholder="Create a password" autocomplete="new-password" required>
+                </div>
+                
+                <div class="error-message" id="registerErrorMessage" role="alert">Passwords must be at least 6 characters.</div>
+                <div class="success-message" id="registerSuccessMessage" role="alert">Account created successfully!</div>
+
+                <button type="submit" class="auth-button">Create Account</button>
+            </form>
+
+            <p class="toggle-text">Already have an account? <span class="toggle-link" id="showLogin">Sign in instead</span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
